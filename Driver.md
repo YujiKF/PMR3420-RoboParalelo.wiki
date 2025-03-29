@@ -27,7 +27,7 @@ Vale ressaltar que a fonte de alimentação utilizada será uma de **12V@10A**, 
 
 * Input 1 e 2 (Pinos 5 e 7): Controla a direção do motor A e também serve de freio, como a tabela abaixo:
 
-<div align="center">![image](https://github.com/user-attachments/assets/b9b9c4be-a43c-4ac0-8c3b-441da7df1c2d)</div>
+![image](https://github.com/user-attachments/assets/b9b9c4be-a43c-4ac0-8c3b-441da7df1c2d)
 
 * Enable A e B (Pinos 6 e 11): São responsáveis por "controlar" o lado da ponte H de mesma letra, o Enable A em HIGH (5V) faz com que o lado A da ponte esteja ativado, assim como estar em LOW (0V) faz com que esteja desligado, o mesmo vale para o Enable B que controla o lado B da ponte.
 
