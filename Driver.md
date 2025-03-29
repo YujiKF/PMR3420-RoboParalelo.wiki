@@ -29,7 +29,7 @@ Vale ressaltar que a fonte de alimentação utilizada será uma de **12V@10A**, 
 
 ![image](https://github.com/user-attachments/assets/b9b9c4be-a43c-4ac0-8c3b-441da7df1c2d)
 
-* Enable A e B (Pinos 6 e 11): São responsáveis por "controlar" o lado da ponte H de mesma letra, o Enable A em HIGH (5V) faz com que o lado A da ponte esteja ativado, assim como estar em LOW (0V) faz com que esteja desligado, o mesmo vale para o Enable B que controla o lado B da ponte.
+* Enable A e B (Pinos 6 e 11): São responsáveis por controlar o lado da ponte H de mesma letra. Enable A em HIGH (5V) faz com que o lado A da ponte esteja ativado, assim como estar em LOW (0V) faz com que esteja desligado, além disso, é possível utilizar uma terceira configuração ao enviar uma onda PWM por esse pino para controlar a velocidade do motor, e o mesmo vale para o Enable B que controla o lado B da ponte. 
 
 * GND (Pino 8): É o terra do driver, é importante lembrar que este deve estar conectado com TODOS os GNDs de todos os circuitos que envolvem o driver.
 
