@@ -17,7 +17,7 @@ Vale ressaltar que a fonte de alimentação utilizada será uma de **12V@10A**, 
 
 # Funcionamento dos pinos
 
-<div align="center"> ![image](https://github.com/user-attachments/assets/22adf812-1963-4941-aa6c-5c9da9022ea8) </div>
+![image](https://github.com/user-attachments/assets/22adf812-1963-4941-aa6c-5c9da9022ea8)
 
 * Sense A e B (Pinos 1 e 15): Serve para monitorar a corrente que está indo para carga (é útil para saber se estamos perto do limite de corrente do driver). Usando um resistor entre o pino Sense e o GND, podemos medir a tensão nele e atráves da primeira Lei de Ohm (V = Ri) descobrimos a corrente que está indo para a carga, isso é possível usando um resistor de sentido de corrente, que tem resistência baixa ~~(agindo _quase_ como condutor)~~ e com precisão de resistência alta. Entre o **pino 1 e GND** temos a corrente do **lado A** e entre o **pino 15 e GND** temos a corrente do **lado B**.
 
