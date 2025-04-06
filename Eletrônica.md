@@ -70,4 +70,23 @@ Esse regulador será utilizado para baixar a tensão de 12V que virá da fonte d
 
 * Output: É a saída da tensão que foi regulada, no nosso caso, é 5V. (Repare que o final do nome do regulador induz isso, LM78*05*.)
 
+# Diodo 
+## Motivo de escolha e informações gerais
 
+São os diodos numerados de D1 a D4 na imagem a seguir, como é possível observar, são [diodos de _flyback_](https://en.wikipedia.org/wiki/Flyback_diode), isto é, quando o motor para ou muda de direção muito rapidamente, ele gera uma força eletromotriz reversa que pode danificar os transistores da ponte. Portanto, existem duas opções que podemos utilizar: diodos Ultra Rápidos ou Schottky, é necessário que os diodos utilizados nesse caso tenham um tempo de recuperação reversa baixo, como diz o datasheet, pelo menos menor que 200 nano segundos. Com isso em mente, encontrei essas duas opções:
+
+| Local de compra  | Fabricante |  Tempo de recuperação |  Tempo de recuperação |   
+| ------------- | ------------- | ------------- | ------------- |
+| [Ryndack Componentes](https://www.ryndackcomponentes.com.br/1n5822-diodo-retificador-schottky-3a-40v.html) | [STMicroeletronics](https://br.mouser.com/datasheet/2/389/1n5822-1848813.pdf) | 1N5822 | ???? |
+| [MultComercial](https://www.multcomercial.com.br/diodo-retificador-ultra-rapido-uf5408-3a-1000v-do-201ada-dc.html) | [Vishay](https://www.vishay.com/docs/88756/uf5400.pdf)  | UF5408 | 75ns |
+
+
+Não encontrei o tempo do Schottky mas ele com certeza atende a necessidade, o próprio datasheet o recomenda.
+
+![image](https://github.com/user-attachments/assets/4a7837a8-bfdb-46d6-933d-1b83ef76a604)
+
+## Especificações necessárias
+
+* Tensão de Operação Máxima: 12V
+* Corrente máxima: 3A
+* Tempo de recuperação reversa: < 200ns
