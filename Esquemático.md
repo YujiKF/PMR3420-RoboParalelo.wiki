@@ -1,4 +1,4 @@
-# Esquemático
+# Informações gerais
 
 É responsável por mostrar como serão feitas as conexões na nossa placa, que posteriormente será feita na PCB, sua primeira versão está assim:
 
