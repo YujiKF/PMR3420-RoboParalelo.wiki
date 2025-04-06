@@ -12,7 +12,6 @@ Atualmente o driver que será utilizado será o L298N, como [definido pela maté
 * Corrente lógica: 0~36 mA
 * Limites de Temperatura: -20 a +135 °C
 * Potência Máxima: 25 W
-* Dimensões: 43 x 43 x 27 mm.
 
 Vale ressaltar que a fonte de alimentação utilizada será uma de **12V@10A**, isto é, estamos dentro das especificações, além disso, é essa a tensão (chamada de Vcc) que será enviada para o funcionamentos do motores.
 
@@ -39,3 +38,34 @@ Vale ressaltar que a fonte de alimentação utilizada será uma de **12V@10A**, 
 * Input 3 e 4 (Pinos 10 e 12): A mesma coisa que os input 1 e 2, mas para o motor B
 
 * Output 3 e 4 (Pinos 13 e 14): Saída da lado B da ponte, é aqui que deve estar conectado o motor do lado B.
+
+# Regulador de tensão
+
+## Motivo de escolha e informações gerais
+O regulador utilizado será o L7805CV, como quase [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/Materiais.pdf), é dito ser um 7805, mas existem diversas fabricantes que fazem esse regulador, no caso, optamos pela STMicroeletronics, porque é mais fácil de encontrar aqui no Brasil, além de suportar um pouco mais de corrente, cerca de 1.5A, diferente dos 1A dos outros reguladores, além disso, seu coeficiente de temperatura de junção-ambiente é o menor de todos (empatando apenas com a UsinaInfo). 
+
+| Local de compra  | Fabricante |  Coeficiente de temperatura junção-ambiente $(R_θJA)$|
+| ------------- | ------------- | ------------- |
+| UsinaInfo  | [National Semiconductor](https://datasheet.octopart.com/LM7805CT-NOPB-Texas-Instruments-datasheet-7273848.pdf)  | 50°C/W |
+| MakerHero | [FairChild Semiconductor](https://www.makerhero.com/img/files/download/LM78XX-Datasheet.pdf) | 65°C/W |
+| Robocore | [ON Semiconductor](https://d229kd5ey79jzj.cloudfront.net/436/MC7800-D.PDF)  | 65°C/W |
+| MultComercial | [STMicroelectronics](https://br.mouser.com/datasheet/2/389/l78-1849632.pdf)  | 50°C/W |
+
+Esse regulador será utilizado para baixar a tensão de 12V que virá da fonte de alimentação para 5V, que é a tensão que o driver precisa, além disso também será responsável por alimentar o microcontrolador PIC. 
+
+## Especificações
+
+* Tensão de Operação Máxima: 35V
+* Corrente máxima: 1.5A
+* Limites de Temperatura: -0 a +125 °C
+* Coeficiente de temperatura junção-ambiente $(R_θJA)$: 50°C/W
+
+## Funcionamento dos pinos
+
+![image](https://github.com/user-attachments/assets/39077657-ce9b-47b7-93a6-c493ee83115d)
+
+Input: É onde a tensão que queremos que seja regulada entra, no nosso caso, a tensão da fonte de alimentação
+GND: É o terra do regulador, deve ser conectado com todos os GNDs da placa.
+Output: É a saída da tensão que foi regulada, no nosso caso, é 5V. (Repare que o final do nome do regulador induz isso, LM78*05*.)
+
+
