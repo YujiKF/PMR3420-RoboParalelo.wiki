@@ -21,7 +21,7 @@ O Input (pino 1) do regulador está conectado ao header J2 pois é de onde vem a
 
 # Conexões do header J1
 
-Será utilizado o exato mesmo header da placa de Microcontroladores (PMR3406), será conectado a esta mesma placa através de um cabo flat fêmea-fêmea de 26 vias. Suas conexões são conforme o exigido pela matéria:
+Será utilizado o exato mesmo header da placa de Microcontroladores (PMR3406), será conectado a esta mesma placa através de um cabo flat fêmea-fêmea de 26 vias. Suas conexões são conforme o [exigido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/PI-7/Conexoes%20PI-7%202025.pdf):
 
 ![image](https://github.com/user-attachments/assets/309d09c3-9ed6-4f4b-92c5-2463db0ce58b)
 
@@ -35,7 +35,7 @@ Será utilizado o exato mesmo header da placa de Microcontroladores (PMR3406), s
 
 # Conexões do header J3
 
-É o header do motor, o que engloba os dois pinos do motor, assim como os pinos do encoder: seus canais A e B, alimentação e GND. É um pino de 8 vias com seus dois últimos pinos sem conexão. Suas conexões também são conforme o exigido pela matéria:
+É o header do motor, o que engloba os dois pinos do motor, assim como os pinos do encoder: seus canais A e B, alimentação e GND. É um pino de 8 vias com seus dois últimos pinos sem conexão. Suas conexões também são conforme o [exigido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/PI-7/Conexoes%20PI-7%202025.pdf):
 
 ![image](https://github.com/user-attachments/assets/fd3e5071-5807-47be-9284-be9dc94c0b77)
 
