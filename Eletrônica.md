@@ -64,10 +64,10 @@ Esse regulador será utilizado para baixar a tensão de 12V que virá da fonte d
 
 ![image](https://github.com/user-attachments/assets/39077657-ce9b-47b7-93a6-c493ee83115d)
 
-Input: É onde a tensão que queremos que seja regulada entra, no nosso caso, a tensão da fonte de alimentação
+* Input: É onde a tensão que queremos que seja regulada entra, no nosso caso, a tensão da fonte de alimentação
 
-GND: É o terra do regulador, deve ser conectado com todos os GNDs da placa.
+* GND: É o terra do regulador, deve ser conectado com todos os GNDs da placa.
 
-Output: É a saída da tensão que foi regulada, no nosso caso, é 5V. (Repare que o final do nome do regulador induz isso, LM78*05*.)
+* Output: É a saída da tensão que foi regulada, no nosso caso, é 5V. (Repare que o final do nome do regulador induz isso, LM78*05*.)
 
 
