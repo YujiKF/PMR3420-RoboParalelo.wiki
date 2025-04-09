@@ -12,6 +12,7 @@ Os pinos input 1 (pino 5) e 4 (pino 12) assim como os pinos input 2 (pino 7) e 3
 
 O Enable está conectado a PWM1 (pino 18 do header J1), pois é nesse pino que deve ser enviada uma PWM para controlar a velocidade do motor, enquanto isso o Input 1 está conectado ao DIR 1 (pino 20 do header J1) para controlar a direção, da mesma forma que o Input 2 está conectado PWM2 (pino 22 do header J1).
 
+Eu fiz essa conexões do driver de forma temporária, eu **acho** que faz mais sentido dessa forma porque eu prefiro continuar enviando a PWM pelo Enable e usar a outra PWM como se fosse um GPIO (alternando o duty cycle de 100% para 0%, isso se a gente não puder só fazer ele virar um GPIO mesmo) para controlar a direção junto com o DIR1 (que vem do PIC). Tem uma [issue aberta](https://github.com/YujiKF/PMR3420-RoboParalelo/issues/3#issuecomment-2788066575) discutindo isso.
 
 # Conexões do regulador
 ![image](https://github.com/user-attachments/assets/34b435e0-0d47-4a03-803e-75dcc1694718)
