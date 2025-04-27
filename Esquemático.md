@@ -1,8 +1,9 @@
 # Informações gerais
 
-É responsável por mostrar como serão feitas as conexões na nossa placa, que posteriormente será feita na PCB, sua primeira versão está assim:
+É responsável por mostrar como serão feitas as conexões na nossa placa, que posteriormente será feita na PCB, sua atual versão está assim:
 
-![image](https://github.com/user-attachments/assets/7ff90c26-aacb-4f6f-b3e0-1a2c47fe07ac)
+![image](https://github.com/user-attachments/assets/6581a302-3b66-4a60-bd4a-749ba1ec64a5)
+
 
 # Conexões do driver
 
@@ -26,6 +27,7 @@ Será utilizado o exato mesmo header da placa de Microcontroladores (PMR3406), s
 
 ![image](https://github.com/user-attachments/assets/309d09c3-9ed6-4f4b-92c5-2463db0ce58b)
 
+
 # Conexões do header J2
 
 [Conector KK macho](https://www.baudaeletronica.com.br/produto/conector-kk-macho-25mm-2-vias.html) onde será conectado o cabo KK fêmea (para isso é necessário crimpar o [terminal KK fêmea](https://www.ryndackcomponentes.com.br/terminal-para-alojamento-kk-2-5mm.html) no cabo e encaixar dentro do [alojamento](https://www.ryndackcomponentes.com.br/conector-alojamento-2-vias-kk-2-54mm.html)) que virá da fonte de alimentação, apenas 12V e GND aqui. 
@@ -39,7 +41,6 @@ Será utilizado o exato mesmo header da placa de Microcontroladores (PMR3406), s
 É o header do motor, o que engloba os dois pinos do motor, assim como os pinos do encoder: seus canais A e B, alimentação e GND. É um pino de 8 vias com seus dois últimos pinos sem conexão. Suas conexões também são conforme o [exigido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/PI-7/Conexoes%20PI-7%202025.pdf):
 
 ![image](https://github.com/user-attachments/assets/fd3e5071-5807-47be-9284-be9dc94c0b77)
-
 
 
 
