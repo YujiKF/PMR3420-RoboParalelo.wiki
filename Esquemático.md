@@ -41,5 +41,17 @@ Será utilizado o exato mesmo header da placa de Microcontroladores (PMR3406), s
 
 ![image](https://github.com/user-attachments/assets/fd3e5071-5807-47be-9284-be9dc94c0b77)
 
+# Conexões do header J4
+
+Serve para debugs futuros, para prender o GND do osciloscópio, acessar mais facilmente o GND com o multímetro, etc. 
+
+![image](https://github.com/user-attachments/assets/ad69c95d-8438-414d-b37e-aec9a684f1b5)
+
+# Conexões do header J4
+
+Funciona da mesma forma que o J3, mas para a alimentação (12V)
+
+![image](https://github.com/user-attachments/assets/0384d09b-2f99-433f-a042-a16a69ac4ff2)
+
 
 
