@@ -1,7 +1,7 @@
 # Driver
 ## Motivo de escolha e informações gerais
 
-Atualmente o driver que será utilizado será o L298N, como [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/Materiais.pdf). É possível encontrar mais informações sobre seu funcionamento em seu [datasheet](https://www.st.com/resource/en/datasheet/l298.pdf), nele conseguimos reunir algumas informações relevantes, por exemplo:
+Atualmente o driver que será utilizado será o **L298N**, como [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/Materiais.pdf). É possível encontrar mais informações sobre seu funcionamento em seu [datasheet](https://www.st.com/resource/en/datasheet/l298.pdf), nele conseguimos reunir algumas informações relevantes, por exemplo:
 
 ## Especificações
 
@@ -42,7 +42,7 @@ Vale ressaltar que a fonte de alimentação utilizada será uma de **12V@10A**, 
 # Regulador de tensão
 
 ## Motivo de escolha e informações gerais
-O regulador utilizado será o L7805CV, como quase [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/Materiais.pdf), é dito ser um 7805, mas existem diversas fabricantes que fazem esse regulador, no caso, optamos pela STMicroeletronics, porque é mais fácil de encontrar aqui no Brasil, além de suportar um pouco mais de corrente, cerca de 1.5A, diferente dos 1A dos outros reguladores, além disso, seu coeficiente de temperatura de junção-ambiente é o menor de todos (empatando apenas com a UsinaInfo). 
+O regulador utilizado será o **L7805CV**, como quase [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/Materiais.pdf), é dito ser um 7805, mas existem diversas fabricantes que fazem esse regulador, no caso, optamos pela STMicroeletronics, porque é mais fácil de encontrar aqui no Brasil, além de suportar um pouco mais de corrente, cerca de 1.5A, diferente dos 1A dos outros reguladores, além disso, seu coeficiente de temperatura de junção-ambiente é o menor de todos (empatando apenas com a UsinaInfo). 
 
 | Local de compra  | Fabricante |  Coeficiente de temperatura junção-ambiente $(R_θJA)$|
 | ------------- | ------------- | ------------- |
@@ -73,7 +73,7 @@ Esse regulador será utilizado para baixar a tensão de 12V que virá da fonte d
 # Diodo 
 ## Motivo de escolha e informações gerais
 
-São os diodos numerados de D1 a D4 na imagem a seguir, como é possível observar, são [diodos de _flyback_](https://en.wikipedia.org/wiki/Flyback_diode), isto é, quando o motor para ou muda de direção muito rapidamente, ele gera uma força eletromotriz reversa que pode danificar os transistores da ponte, portanto, existem duas opções de diodos que podemos utilizar: diodos Ultra Rápidos ou diodos Schottky, é necessário que eles tenham um tempo de recuperação reversa baixo pois precisam comutar várias vezes, conforme a frequência da PWM enviada ao motor (que deve estar na casa dos milhares de Hertz), conforme o datasheet eles devem ter tempo de recuperação reversa menor que 200 nano segundos. Com isso em mente, encontrei essas duas opções:
+São os diodos numerados de D1 a D4 na imagem a seguir, como é possível observar, são [diodos de _flyback_](https://en.wikipedia.org/wiki/Flyback_diode), isto é, quando o motor para ou muda de direção muito rapidamente, ele gera uma força eletromotriz reversa que pode danificar os transistores da ponte, portanto, existem duas opções de diodos que podemos utilizar: diodos Ultra Rápidos ou diodos Schottky, é necessário que eles tenham um tempo de recuperação reversa baixo pois precisam comutar várias vezes, conforme a frequência da PWM enviada ao motor (que deve estar na casa dos milhares de Hertz), conforme o _datasheet_ eles devem ter tempo de recuperação reversa menor que 200 nano segundos. Com isso em mente, encontrei essas duas opções:
 
 | Local de compra  | Fabricante |  Modelo |  Tempo de recuperação |   
 | ------------- | ------------- | ------------- | ------------- |
@@ -86,6 +86,8 @@ OBS: Não encontrei o tempo de nenhum dos Schottky mas eles com certeza atendem 
 OBS 2: Conversei com o Jun e ele me recomendou esse diodo, por ter na descrição do _datasheet_ dele _"[...] suited for [...], free wheeling [...]"_
 
 ![image](https://github.com/user-attachments/assets/4a7837a8-bfdb-46d6-933d-1b83ef76a604)
+
+Portanto, vamos usar o **diodo Schottky 1N581**7, porque atende os requisitos, é fácil de achar e barato.
 
 ## Especificações necessárias
 
