@@ -1,7 +1,7 @@
 # Driver
 ## Motivo de escolha e informações gerais
 
-Atualmente o driver que será utilizado será o **L298N**, como [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/Materiais.pdf). É possível encontrar mais informações sobre seu funcionamento em seu [datasheet](https://www.st.com/resource/en/datasheet/l298.pdf), nele conseguimos reunir algumas informações relevantes, por exemplo:
+Atualmente o driver que será utilizado será o **L298N**, como [definido pela matéria](https://github.com/YujiKF/PMR3420-RoboParalelo/blob/main/Documentos/PI-7/Materiais.pdf). É possível encontrar mais informações sobre seu funcionamento em seu [datasheet](https://www.st.com/resource/en/datasheet/l298.pdf), nele conseguimos reunir algumas informações relevantes, por exemplo:
 
 ## Especificações
 
