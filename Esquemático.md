@@ -47,7 +47,7 @@ Serve para debugs futuros, para prender o GND do osciloscópio, acessar mais fac
 
 ![image](https://github.com/user-attachments/assets/ad69c95d-8438-414d-b37e-aec9a684f1b5)
 
-# Conexões do header J4
+# Conexões do header J5
 
 Funciona da mesma forma que o J3, mas para a alimentação (12V)
 
