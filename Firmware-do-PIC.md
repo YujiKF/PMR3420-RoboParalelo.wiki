@@ -12,7 +12,7 @@ Para estabelecer a comunicação serial, é necessário utilizar o conversor USB
 
 - Definir espaçamento de pelo menos X (a ser encontrado) milissegundos entre cada caractere enviado.
 
-- Utilizar qualquer Terminal Serial, como o [Putty](https://www.putty.org/), [RealTerm](https://sourceforge.net/projects/realterm/) ou do Arduino IDE. *OU* um dos [códigos dessa pasta](https://github.com/YujiKF/PMR3420-RoboParalelo/tree/main/Eletr%C3%B4nica%20%2B%20Controle/Software/SerialPI7), sendo que é *NECESSÁRIO* alterar o código para o espaçamento entre caracteres correto e para a porta COM correta, além disso é explicado logo a baixo como utilizá-los.
+- Utilizar qualquer Terminal Serial, como o [Putty](https://www.putty.org/), [RealTerm](https://sourceforge.net/projects/realterm/) ou do Arduino IDE. *OU* um dos [códigos dessa pasta](https://github.com/YujiKF/PMR3420-RoboParalelo/tree/main/Eletr%C3%B4nica%20%2B%20Controle/Software/SerialPI7), sendo que é *NECESSÁRIO* alterar o código para o espaçamento entre caracteres correto e para a porta COM correta, além disso, é explicado logo a baixo como utilizá-los.
 
 ## Como compilar as versões em C e C++
 
