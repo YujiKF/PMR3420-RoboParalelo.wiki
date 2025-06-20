@@ -19,28 +19,27 @@ Para estabelecer a comunicação serial, é necessário utilizar o conversor USB
 ## Versão em C++
 Para o código em C++, eu utilizei a biblioteca [SeriaLib do Lulu](https://lucidar.me/en/serialib/cross-plateform-rs232-serial-library/), que tem um arquivo .cpp e um .h, que podem ser baixados no final da página _linkada_ anteriormente, se necessário. Para compilar, é necessário deixar os 3 arquivos numa pasta (dois da "biblioteca" e a nosso arquivo _main.cpp_. Com isso, basta abrir o cmd da pasta com os 3 arquivos e digitar:
 
-g++ -o cplus2_serial.exe main.cpp serialib.cpp
+> g++ -o cplus2_serial.exe main.cpp serialib.cpp
 
 depois, para utilizar esse arquivo:
 
-cplus2_serial.exe
+> cplus2_serial.exe
 
 ## Versão em C
 Para o código em C, não utilizei biblioteca nenhuma, portanto, basta digitar no CMD que está com a main.c:
 
-gcc -o c_serial.exe main.c
+> gcc -o c_serial.exe main.c
 
 depois, para utilizar esse arquivo:
 
-
-c_serial.exe
+> c_serial.exe
 
 ## Versão em Python
 
 Aqui também utilizei uma biblioteca, a pyserial, portanto é necessário instalar usando o comando:
 
-pip install pyserial
+> pip install pyserial
 
 depois, interpretar utilizando:
 
-python main.py
+> python main.py
