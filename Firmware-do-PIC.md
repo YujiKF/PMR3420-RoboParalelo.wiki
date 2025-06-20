@@ -14,9 +14,9 @@ Para estabelecer a comunicação serial, é necessário utilizar o conversor USB
 
 - Utilizar qualquer Terminal Serial, como o [Putty](https://www.putty.org/), [RealTerm](https://sourceforge.net/projects/realterm/) ou do Arduino IDE. *OU* um dos [códigos dessa pasta](https://github.com/YujiKF/PMR3420-RoboParalelo/tree/main/Eletr%C3%B4nica%20%2B%20Controle/Software/SerialPI7), sendo que é *NECESSÁRIO* alterar o código para o espaçamento entre caracteres correto e para a porta COM correta, além disso, é explicado logo a baixo como utilizá-los.
 
-# Como compilar as versões em C e C++
+# Como utilizar os códigos, para uma alternativa ao método de Terminal Serial
 
-## C++
+## Versão em C++
 Para o código em C++, eu utilizei a biblioteca [SeriaLib do Lulu](https://lucidar.me/en/serialib/cross-plateform-rs232-serial-library/), que tem um arquivo .cpp e um .h, que podem ser baixados no final da página _linkada_ anteriormente, se necessário. Para compilar, é necessário deixar os 3 arquivos numa pasta (dois da "biblioteca" e a nosso arquivo _main.cpp_. Com isso, basta abrir o cmd da pasta com os 3 arquivos e digitar:
 
 g++ -o cplus2_serial.exe main.cpp serialib.cpp
@@ -25,7 +25,7 @@ depois, para utilizar esse arquivo:
 
 cplus2_serial.exe
 
-## C
+## Versão em C
 Para o código em C, não utilizei biblioteca nenhuma, portanto, basta digitar no CMD que está com a main.c:
 
 gcc -o c_serial.exe main.c
@@ -35,7 +35,7 @@ depois, para utilizar esse arquivo:
 
 c_serial.exe
 
-## Como interpretar o código em Python
+## Versão em Python
 
 Aqui também utilizei uma biblioteca, a pyserial, portanto é necessário instalar usando o comando:
 
